@@ -1,0 +1,10 @@
+{
+  "name": "scale_smoke",
+  "embedder": {"kind": "hash", "dim": 512},
+  "tenant_counts": [1, 10, 50],
+  "filler_docs": 5,
+  "queries": 100,
+  "warmup": 10,
+  "isolation": ["none", "pool_filter", "namespace"],
+  "abac": [false, true]
+}

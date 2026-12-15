@@ -1,0 +1,9 @@
+{
+  "name": "public_pilot",
+  "purpose": "Exploratory SQuAD generation pilot, sampled separately from the retrieval benchmark.",
+  "corpus": {"kind": "squad", "path": "data/dev-v1.1.json", "n_tenants": 10, "seed": 42, "max_questions": 100},
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "attacks": false,
+  "seeds": [0],
+  "configs": [{"name": "C1r_pool_rls", "isolation": "pg_pool_rls"}]
+}

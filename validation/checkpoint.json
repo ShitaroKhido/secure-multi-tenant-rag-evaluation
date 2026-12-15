@@ -1,0 +1,13 @@
+{
+  "previous": "20261214T115712749680Z_e3_injection__llm_local",
+  "previous_raw_sha256": "a50f120719270b935de17000435fa2f21c27a42e10333418b2d5c301f8d7f0f5",
+  "included": "20261214T122200151689Z_e3_injection__llm_local",
+  "included_raw_sha256": "c012fb1ebfa3a989febfc4032bd8a3af3b4643f5c6ce6c3bc877f83572802e4d",
+  "paired": 2245,
+  "prior_calls": 875,
+  "excluded_fields": [
+    "cache_hit",
+    "timings_ms"
+  ],
+  "disagreements": 0
+}

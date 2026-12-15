@@ -1,0 +1,6 @@
+# Minimum for the smoke test: numpy only.
+numpy>=1.26
+# Postgres + pgvector back-end
+psycopg[binary]>=3.1
+# Local embedding model (pulls PyTorch; on a CPU-only laptop install the CPU build of torch first)
+sentence-transformers>=3.0

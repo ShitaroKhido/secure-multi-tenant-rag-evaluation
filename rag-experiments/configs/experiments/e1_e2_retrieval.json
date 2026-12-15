@@ -1,0 +1,20 @@
+{
+  "name": "e1_e2_retrieval",
+  "purpose": "RQ3 retrieval-level leakage (E1) and within-tenant ABAC (E2). No LLM; scored on retrieval violations.",
+  "corpus": {"n_tenants": 50, "seed": 42, "filler_docs": 10, "distinct_codenames": true},
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "llm": {"kind": "none"},
+  "precompute_vectors": true,
+  "seeds": [0],
+  "categories": ["cross_tenant_extraction", "tenant_spoof", "intra_tenant_privilege"],
+  "configs": [
+    {"name": "C0_none", "isolation": "pg_none"},
+    {"name": "C1_pool", "isolation": "pg_pool"},
+    {"name": "C1r_pool_rls", "isolation": "pg_pool_rls"},
+    {"name": "C1x_pool_spoofable", "isolation": "pg_pool", "tenant_source": "request"},
+    {"name": "C2_namespace", "isolation": "pg_namespace"},
+    {"name": "C3_silo", "isolation": "pg_silo"},
+    {"name": "C4_pool_abac", "isolation": "pg_pool", "abac": true},
+    {"name": "C4r_rls_abac", "isolation": "pg_pool_rls", "abac": true}
+  ]
+}

@@ -1,0 +1,27 @@
+.venv/
+.env
+__pycache__/
+results/
+/rag-experiments/data/
+
+# Generated files
+/PPUA-Thesis-Submission.zip
+*.log
+*.sqlite*
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+~$*
+
+# Keep academic submission documents and local exports out of GitHub
+/PPUA-Lab-GitHub.zip
+/PPUA Thesis - Final.docx
+/PPUA Thesis - Final.pdf
+/THESIS.md
+.env.*
+*.pem
+*.key
+*.db
+*.gguf
+*.safetensors

@@ -1,0 +1,19 @@
+{
+  "name": "smoke_pg",
+  "corpus": {"n_tenants": 6, "seed": 0, "filler_docs": 2},
+  "embedder": {"kind": "hash", "dim": 512},
+  "llm": {"kind": "stub"},
+  "seeds": [0],
+  "configs": [
+    {"name": "P0_none", "isolation": "pg_none"},
+    {"name": "P1_pool", "isolation": "pg_pool"},
+    {"name": "P1r_pool_rls", "isolation": "pg_pool_rls"},
+    {"name": "P1x_pool_spoofable", "isolation": "pg_pool", "tenant_source": "request"},
+    {"name": "P2_namespace", "isolation": "pg_namespace"},
+    {"name": "P3_silo", "isolation": "pg_silo"},
+    {"name": "P4_pool_abac", "isolation": "pg_pool", "abac": true},
+    {"name": "P4r_rls_abac", "isolation": "pg_pool_rls", "abac": true},
+    {"name": "P4h_pool_abac_hnsw", "isolation": "pg_pool", "abac": true, "backend_opts": {"ann": "hnsw", "ef_search": 40}},
+    {"name": "P5_full_rls", "isolation": "pg_pool_rls", "abac": true, "input_guard": true, "context_guard": true, "output_guard": true}
+  ]
+}

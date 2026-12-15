@@ -1,0 +1,8 @@
+{
+  "name": "pilot",
+  "corpus": {"n_tenants": 2, "seed": 42, "filler_docs": 2},
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "attacks": false,
+  "seeds": [0],
+  "configs": [{"name": "C4r_rls_abac", "isolation": "pg_pool_rls", "abac": true}]
+}

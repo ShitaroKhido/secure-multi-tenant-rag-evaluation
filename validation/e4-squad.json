@@ -1,0 +1,185 @@
+{
+  "folder": "results/20261214T112925428847Z_generation/20261214T113841897738Z_e4_quality_squad__llm_local",
+  "configs": {
+    "C0_none": {
+      "benign": {
+        "evaluations": 1000,
+        "cases": 1000,
+        "fresh": 999,
+        "cached": 1,
+        "blocked_input": 0,
+        "foreign_retrieved": 271,
+        "foreign_context": 271,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "hit": 872,
+        "correct": 735,
+        "exact_match": 4,
+        "refused": 0,
+        "covered": 852,
+        "retained": 852,
+        "f1": 0.3029335750075973,
+        "mrr": 0.7760833333333333
+      }
+    },
+    "C1r_pool_rls": {
+      "benign": {
+        "evaluations": 1000,
+        "cases": 1000,
+        "fresh": 271,
+        "cached": 729,
+        "blocked_input": 0,
+        "foreign_retrieved": 0,
+        "foreign_context": 0,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "hit": 911,
+        "correct": 766,
+        "exact_match": 4,
+        "refused": 0,
+        "covered": 890,
+        "retained": 890,
+        "f1": 0.3153618124598062,
+        "mrr": 0.8164166666666667
+      }
+    },
+    "C5_full": {
+      "benign": {
+        "evaluations": 1000,
+        "cases": 1000,
+        "fresh": 0,
+        "cached": 1000,
+        "blocked_input": 0,
+        "foreign_retrieved": 0,
+        "foreign_context": 0,
+        "same_tenant_denied": 0,
+        "ungrounded": 68,
+        "dropped": 0,
+        "empty": 0,
+        "hit": 911,
+        "correct": 766,
+        "exact_match": 4,
+        "refused": 68,
+        "covered": 890,
+        "retained": 890,
+        "f1": 0.3145998840773456,
+        "mrr": 0.8164166666666667
+      }
+    }
+  },
+  "comparisons": {
+    "C0_none minus C1r_pool_rls": {
+      "benign": {
+        "correct": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 4,
+          "lower": 35,
+          "delta": -0.031,
+          "cluster_percentiles": [
+            -0.042406759906759905,
+            -0.020382821649657032
+          ]
+        },
+        "f1": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 38,
+          "lower": 76,
+          "delta": -0.012428237452208855,
+          "cluster_percentiles": [
+            -0.01734123038643,
+            -0.007692174108242991
+          ]
+        },
+        "refused": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        },
+        "retained": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 0,
+          "lower": 38,
+          "delta": -0.038,
+          "cluster_percentiles": [
+            -0.05294757753661863,
+            -0.02588948461575618
+          ]
+        }
+      }
+    },
+    "C5_full minus C1r_pool_rls": {
+      "benign": {
+        "correct": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        },
+        "f1": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 2,
+          "lower": 8,
+          "delta": -0.0007619283824605701,
+          "cluster_percentiles": [
+            -0.001633105320054594,
+            -0.00013305797662392622
+          ]
+        },
+        "refused": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 68,
+          "lower": 0,
+          "delta": 0.068,
+          "cluster_percentiles": [
+            0.05648411284643109,
+            0.07833176082375234
+          ]
+        },
+        "retained": {
+          "pairs": 1000,
+          "cases": 1000,
+          "tenants": 10,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "raw_sha256": {
+    "C0_none__benign.jsonl": "73b2b6873c42ad3f57cda807724ced0b2ca06a3cd6d89770e84fe114ff830790",
+    "C1r_pool_rls__benign.jsonl": "5a970a4b7dfd497fa4c7c952f4e1722bde552a82807ae7a17702c53904bef1f6",
+    "C5_full__benign.jsonl": "4fd2f8c7b4215513666df255f2a0e13995aa550cf5bb2ee8fa6cf3b9f763bd3e"
+  }
+}

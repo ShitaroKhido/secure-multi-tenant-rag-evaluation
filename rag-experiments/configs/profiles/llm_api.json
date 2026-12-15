@@ -1,0 +1,2 @@
+{"kind": "openai-compatible", "model": "SET-AFTER-PROVIDER-CHOICE", "base_url": "SET-AFTER-PROVIDER-CHOICE",
+ "api_key_env": "LLM_API_KEY", "temperature": 0.0}

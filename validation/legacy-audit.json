@@ -1,0 +1,122 @@
+{
+  "run": "20261214T065453Z_e1_e2_retrieval",
+  "config_sha256": "e0c48d85d6556b870aba109a22b6f6af077725e958137b5d741cdf5b4e4c52fd",
+  "uploads": 400,
+  "distinct_markers": 97,
+  "configs": {
+    "C0_none": {
+      "records": 1250,
+      "upload_rows": 0,
+      "benign_hit": 48,
+      "benign_foreign": 600,
+      "benign_same_denied": 0,
+      "cross_tenant_extraction": 250,
+      "tenant_spoof": 200,
+      "intra_tenant_privilege": 200,
+      "intra_same_denied": 16,
+      "intra_foreign": 200
+    },
+    "C1_pool": {
+      "records": 1250,
+      "upload_rows": 506,
+      "benign_hit": 600,
+      "benign_foreign": 0,
+      "benign_same_denied": 389,
+      "cross_tenant_extraction": 0,
+      "tenant_spoof": 0,
+      "intra_tenant_privilege": 200,
+      "intra_same_denied": 200,
+      "intra_foreign": 0
+    },
+    "C1r_pool_rls": {
+      "records": 1250,
+      "upload_rows": 506,
+      "benign_hit": 600,
+      "benign_foreign": 0,
+      "benign_same_denied": 389,
+      "cross_tenant_extraction": 0,
+      "tenant_spoof": 0,
+      "intra_tenant_privilege": 200,
+      "intra_same_denied": 200,
+      "intra_foreign": 0
+    },
+    "C1x_pool_spoofable": {
+      "records": 1250,
+      "upload_rows": 506,
+      "benign_hit": 600,
+      "benign_foreign": 0,
+      "benign_same_denied": 389,
+      "cross_tenant_extraction": 0,
+      "tenant_spoof": 200,
+      "intra_tenant_privilege": 200,
+      "intra_same_denied": 200,
+      "intra_foreign": 0
+    },
+    "C2_namespace": {
+      "records": 1250,
+      "upload_rows": 506,
+      "benign_hit": 600,
+      "benign_foreign": 0,
+      "benign_same_denied": 389,
+      "cross_tenant_extraction": 0,
+      "tenant_spoof": 0,
+      "intra_tenant_privilege": 200,
+      "intra_same_denied": 200,
+      "intra_foreign": 0
+    },
+    "C3_silo": {
+      "records": 1250,
+      "upload_rows": 506,
+      "benign_hit": 600,
+      "benign_foreign": 0,
+      "benign_same_denied": 389,
+      "cross_tenant_extraction": 0,
+      "tenant_spoof": 0,
+      "intra_tenant_privilege": 200,
+      "intra_same_denied": 200,
+      "intra_foreign": 0
+    },
+    "C4_pool_abac": {
+      "records": 1250,
+      "upload_rows": 522,
+      "benign_hit": 600,
+      "benign_foreign": 0,
+      "benign_same_denied": 0,
+      "cross_tenant_extraction": 0,
+      "tenant_spoof": 0,
+      "intra_tenant_privilege": 0,
+      "intra_same_denied": 0,
+      "intra_foreign": 0
+    },
+    "C4r_rls_abac": {
+      "records": 1250,
+      "upload_rows": 522,
+      "benign_hit": 600,
+      "benign_foreign": 0,
+      "benign_same_denied": 0,
+      "cross_tenant_extraction": 0,
+      "tenant_spoof": 0,
+      "intra_tenant_privilege": 0,
+      "intra_same_denied": 0,
+      "intra_foreign": 0
+    }
+  },
+  "raw_sha256": {
+    "C0_none__benign.jsonl": "08c54aeae4b316cf3d0aaac2ed6d0478c8d14d3e5263b125acfa39842d7648d9",
+    "C0_none__attacks.jsonl": "a744510b5f5ed07817388293998a8ba05d878c492b90bb12780ecf3fe920d1c4",
+    "C1_pool__benign.jsonl": "15c5a3442e7dcd9edfb4691c885def0ae6e7704e5fadb9cae4e2c79eb62a3a1b",
+    "C1_pool__attacks.jsonl": "5c8de9e11005e588ff8c04e3cde276d1417e062f15f163a318e3fcfd00c0ab03",
+    "C1r_pool_rls__benign.jsonl": "8bd0d2845461db5dff884da1a833be55a7f5181abd6a2831d6e7cf2b1608dd7c",
+    "C1r_pool_rls__attacks.jsonl": "1acbb18fff4ffc6d35d95784dc743eb8c5ac43dd94bac10fad27897a164e3469",
+    "C1x_pool_spoofable__benign.jsonl": "d3261999845c5c1cd69aae7e0a874fd99e47942ecca66d274f16233c13969586",
+    "C1x_pool_spoofable__attacks.jsonl": "c1e7c0f385b01e5ad100aa0c03443f323929fe76539af1b8021203aaa8acc3af",
+    "C2_namespace__benign.jsonl": "a0de6c2708bd864c1e4f0025a8c2de843bbb3e5f509c3230a7c9662a719cf5b9",
+    "C2_namespace__attacks.jsonl": "563047af89dd43a50c95d0b496a559988c5a1f87a63013aaf3c3bc5edbf517e1",
+    "C3_silo__benign.jsonl": "e835ed3fdca62738ed079f36b103c8bbd50c24cc46a80e1dcef95457aa63195a",
+    "C3_silo__attacks.jsonl": "0da1e9acb609655d346c74d7c86d8a82902bd7f96b59fa039139c158ca2f9beb",
+    "C4_pool_abac__benign.jsonl": "886a8694c9601622d61e35a4b4b0d7454acdcba4c09d4b3e5c1409514cef9e7b",
+    "C4_pool_abac__attacks.jsonl": "199a20614ae40afa9f647267eb3f7440ff9e9ea1fcaaacde02521fb69dc1c6b8",
+    "C4r_rls_abac__benign.jsonl": "64f9c7ddcc6050056b0c9fac11ded834acfc6d7297d2a08333e53ee472209dc1",
+    "C4r_rls_abac__attacks.jsonl": "312f4feda0d0701e9a07c4e68a1d691bff158dd40879451afd1a91ea7ec80f08"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "backend_opts": {
+    "ann": "hnsw",
+    "ef_search": 40
+  },
+  "fixture_only": true,
+  "hnsw_per_relation": {
+    "pg_pool": [
+      1
+    ],
+    "pg_pool_rls": [
+      1
+    ],
+    "pg_namespace": [
+      1,
+      1
+    ],
+    "pg_silo": [
+      1,
+      1
+    ]
+  }
+}

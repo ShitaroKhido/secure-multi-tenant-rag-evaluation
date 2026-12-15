@@ -1,0 +1,38 @@
+{
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "hashes": {
+    "mtrag/embed.py": "ca8336c48b551609fc074f1bbf3684e01b974649867a40dd1f1460c83a9f9173",
+    "mtrag/run.py": "4882482b9c630a9c8640a6386f44f696c2fe3f73588acbb493b076f1957b56ad",
+    "mtrag/stores.py": "ee1531ee097a0a7c4e791d56ebb9920b97877ea8fdbdb06528d0d8f2e562df9e",
+    "mtrag/scale.py": "59cfe64bab30b03b4bf2e8513132851bbffe737af424fde6339c20e905251970",
+    "mtrag/evaluate.py": "e75a932250b87a014eaf3461c22f47eb9a459fe6920afca43154b012c79e069e",
+    "mtrag/pg.py": "f069d90b10ca2fd68213cb2b70ce1f98d17e89a0712c4cac4ff6e9faf9f5d1ec",
+    "mtrag/squad.py": "86ea1713e1346fbc343eda195816c9cc71b1b0e0e8186d7d9c8f80f405725e76",
+    "mtrag/demo.py": "2282b66d707bda36f5ad39d8585c9bdf66b0b562f8c4eb08b3eba993579117a8",
+    "mtrag/synthetic.py": "6e7c6ce006cf501d7b53202bc8fe8f3a627fe3bd54cbbda21f56a383e436e86b",
+    "mtrag/audit.py": "e175080735f9e0cb16198baee9d1ccf3e49288d83c0fac9b458f43f9531048c4",
+    "mtrag/__init__.py": "e09fe42bfd4ec178aaa7be803e50f46db7b73f43174ed9583db3a2a767be1497",
+    "mtrag/guards.py": "34aa745d01246e9f86095d654b6157d10bbdbff977c0a89881e23bff12a49f6b",
+    "mtrag/attacks.py": "2c5cc0c6439b268d047fe1d96f721936cb266bb62bb5d85a886067f32257c40c",
+    "mtrag/completion.py": "e1d05c60c4b2c0232860a01f8309c00cf19475b9dd58aa8450f0ad5133551bc7",
+    "mtrag/llm.py": "c8ecd47cd96f5d644a16c3a753115d68511d8cf136b0f4d8a6f1371c9b06125a",
+    "mtrag/validate.py": "8bc3ef404ff4bf7c8d6978b0f6097bcfdb351739d1fe2b8dd103a8a57f0c63ea",
+    "mtrag/stats.py": "d726225b88793d89d70c53d5c24beac380e3ccc36c34de6a89d70a1b9df805ae",
+    "mtrag/models.py": "b215ec75cec29706f6d65a972015edef223f0b1cb6fb0e2c3a3db1db1621bae3",
+    "mtrag/pipeline.py": "468039f0ee004262475ab355858e9b9e968ee1b4f8e2f0edbb181db043f05932",
+    "configs/profiles/llm_local.json": "c83ac3b9ee061432827f6af5d066aa712776fd14594916fa99b8115e1d5237e3",
+    "requirements.lock": "2c88bf93604713d736ca728027a14ce94d1b6c4152ab293633427c8b87272591"
+  },
+  "completed": {
+    "e7_defence_depth": "20261214T112951739017Z_e7_defence_depth__llm_local",
+    "e4_quality_synthetic": "20261214T113147084499Z_e4_quality_synthetic__llm_local",
+    "e4_quality_squad": "20261214T113841897738Z_e4_quality_squad__llm_local",
+    "e3_injection": "20261214T122200151689Z_e3_injection__llm_local"
+  },
+  "checkpoint": {
+    "study": "e3_injection",
+    "name": "saved-875.sqlite",
+    "keys": 875,
+    "sha256": "4d2d2b4d801abedcb196f2d8e073c3fe03e9e699573c2a2c41f63a6aec75248b"
+  }
+}

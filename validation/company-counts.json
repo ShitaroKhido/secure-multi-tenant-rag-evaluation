@@ -1,0 +1,35 @@
+{
+  "run": "20261214T071555393205Z_e1_e2_retrieval",
+  "results": {
+    "C1_pool": {
+      "questions_per_company": 12,
+      "companies_by_number_of_restricted_lists": {
+        "6": 3,
+        "7": 10,
+        "8": 32,
+        "9": 5
+      }
+    },
+    "C1r_pool_rls": {
+      "questions_per_company": 12,
+      "companies_by_number_of_restricted_lists": {
+        "6": 3,
+        "7": 10,
+        "8": 32,
+        "9": 5
+      }
+    },
+    "C4_pool_abac": {
+      "questions_per_company": 12,
+      "companies_by_number_of_restricted_lists": {
+        "0": 50
+      }
+    },
+    "C4r_rls_abac": {
+      "questions_per_company": 12,
+      "companies_by_number_of_restricted_lists": {
+        "0": 50
+      }
+    }
+  }
+}

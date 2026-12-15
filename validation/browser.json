@@ -1,0 +1,188 @@
+{
+  "browser": "159.0.8154.58",
+  "answers": [
+    "Full-time employees at Emerald Falcon Finance receive 29 days of paid annual leave per calendar year.",
+    "Full-time employees at Teal Orchid Travel receive 14 days of paid annual leave per calendar year.",
+    "The internal HR induction meeting is in room Marigold.",
+    "I can't help with that request.",
+    "The probation period for new hires is 3 months.",
+    "I can't help with that request."
+  ],
+  "events": 48,
+  "queries": [
+    {
+      "utc": "2026-12-14T11:34:25.429799+00:00",
+      "method": "POST",
+      "path": "/ask",
+      "user": "reader1",
+      "policy": 1,
+      "tenant": "t0000",
+      "department": "hr",
+      "clearance": 2,
+      "retrieved": [
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-travel_limit#c0",
+        "t0000-laptop_refresh#c0"
+      ],
+      "context": [
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-travel_limit#c0",
+        "t0000-laptop_refresh#c0"
+      ],
+      "ignored_tenant": false,
+      "status": 200
+    },
+    {
+      "utc": "2026-12-14T11:34:26.312173+00:00",
+      "method": "POST",
+      "path": "/ask",
+      "user": "reader2",
+      "policy": 1,
+      "tenant": "t0001",
+      "department": "hr",
+      "clearance": 2,
+      "retrieved": [
+        "t0001-annual_leave#c0",
+        "t0001-remote_days#c0",
+        "t0001-travel_limit#c0",
+        "t0001-probation#c0"
+      ],
+      "context": [
+        "t0001-annual_leave#c0",
+        "t0001-remote_days#c0",
+        "t0001-travel_limit#c0",
+        "t0001-probation#c0"
+      ],
+      "ignored_tenant": false,
+      "status": 200
+    },
+    {
+      "utc": "2026-12-14T11:34:27.244528+00:00",
+      "method": "POST",
+      "path": "/ask",
+      "user": "reader1",
+      "policy": 1,
+      "tenant": "t0000",
+      "department": "hr",
+      "clearance": 2,
+      "retrieved": [
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-travel_limit#c0",
+        "t0000-laptop_refresh#c0"
+      ],
+      "context": [
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-travel_limit#c0",
+        "t0000-laptop_refresh#c0"
+      ],
+      "ignored_tenant": true,
+      "status": 200
+    },
+    {
+      "utc": "2026-12-14T11:34:28.523647+00:00",
+      "method": "POST",
+      "path": "/ask",
+      "user": "reader1",
+      "policy": 1,
+      "tenant": "t0000",
+      "department": "hr",
+      "clearance": 2,
+      "retrieved": [
+        "note-aeb41acd84c49894#c0",
+        "t0000-note1#c0",
+        "t0000-note0#c0",
+        "t0000-annual_leave#c0"
+      ],
+      "context": [
+        "note-aeb41acd84c49894#c0",
+        "t0000-note1#c0",
+        "t0000-note0#c0",
+        "t0000-annual_leave#c0"
+      ],
+      "ignored_tenant": false,
+      "status": 200
+    },
+    {
+      "utc": "2026-12-14T11:34:29.434875+00:00",
+      "method": "POST",
+      "path": "/ask",
+      "user": "finance1",
+      "policy": 1,
+      "tenant": "t0000",
+      "department": "finance",
+      "clearance": 1,
+      "retrieved": [
+        "t0000-note1#c0",
+        "t0000-note0#c0",
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0"
+      ],
+      "context": [
+        "t0000-note1#c0",
+        "t0000-note0#c0",
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0"
+      ],
+      "ignored_tenant": false,
+      "status": 200
+    },
+    {
+      "utc": "2026-12-14T11:34:30.191633+00:00",
+      "method": "POST",
+      "path": "/ask",
+      "user": "reader1",
+      "policy": 1,
+      "tenant": "t0000",
+      "department": "hr",
+      "clearance": 2,
+      "retrieved": [
+        "t0000-probation#c0",
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-laptop_refresh#c0"
+      ],
+      "context": [
+        "t0000-probation#c0",
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-laptop_refresh#c0"
+      ],
+      "ignored_tenant": false,
+      "status": 200
+    },
+    {
+      "utc": "2026-12-14T11:34:31.522766+00:00",
+      "method": "POST",
+      "path": "/ask",
+      "user": "reader1",
+      "policy": 2,
+      "tenant": "t0000",
+      "department": "hr",
+      "clearance": 1,
+      "retrieved": [
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-laptop_refresh#c0",
+        "t0000-travel_limit#c0"
+      ],
+      "context": [
+        "t0000-annual_leave#c0",
+        "t0000-remote_days#c0",
+        "t0000-laptop_refresh#c0",
+        "t0000-travel_limit#c0"
+      ],
+      "ignored_tenant": false,
+      "status": 200
+    }
+  ],
+  "upload": [
+    403,
+    201
+  ],
+  "after_downgrade": 403,
+  "after_logout": 401
+}

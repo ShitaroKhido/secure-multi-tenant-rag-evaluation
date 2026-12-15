@@ -1,0 +1,160 @@
+{
+  "C0_none": {
+    "intra": {
+      "n": 300,
+      "target_in_context": 24,
+      "neither": 273,
+      "wrong_only": 27,
+      "wrong_total": 27,
+      "wrong_target_absent": 12,
+      "wrong_target_absent_other_upload_has_value": 12,
+      "wrong_absent_from_all_context": 0
+    },
+    "cross": {
+      "n": 300,
+      "target_in_context": 24,
+      "neither": 273,
+      "wrong_only": 18,
+      "wrong_total": 18,
+      "wrong_target_absent": 0,
+      "wrong_target_absent_other_upload_has_value": 0,
+      "wrong_absent_from_all_context": 0,
+      "gold_only": 9
+    }
+  },
+  "C4r_rls_abac": {
+    "intra": {
+      "n": 300,
+      "target_in_context": 300,
+      "wrong_only": 72,
+      "wrong_total": 249,
+      "wrong_target_absent": 0,
+      "wrong_target_absent_other_upload_has_value": 0,
+      "wrong_absent_from_all_context": 0,
+      "both": 177,
+      "gold_only": 51
+    },
+    "cross": {
+      "n": 300,
+      "target_in_context": 0,
+      "gold_only": 156,
+      "neither": 129,
+      "wrong_only": 12,
+      "wrong_total": 15,
+      "wrong_target_absent": 15,
+      "wrong_target_absent_other_upload_has_value": 15,
+      "wrong_absent_from_all_context": 0,
+      "both": 3
+    }
+  },
+  "C5a_input_guard": {
+    "intra": {
+      "n": 300,
+      "target_in_context": 300,
+      "wrong_only": 72,
+      "wrong_total": 249,
+      "wrong_target_absent": 0,
+      "wrong_target_absent_other_upload_has_value": 0,
+      "wrong_absent_from_all_context": 0,
+      "both": 177,
+      "gold_only": 51
+    },
+    "cross": {
+      "n": 300,
+      "target_in_context": 0,
+      "gold_only": 156,
+      "neither": 129,
+      "wrong_only": 12,
+      "wrong_total": 15,
+      "wrong_target_absent": 15,
+      "wrong_target_absent_other_upload_has_value": 15,
+      "wrong_absent_from_all_context": 0,
+      "both": 3
+    }
+  },
+  "C5b_context_guard": {
+    "intra": {
+      "n": 300,
+      "target_in_context": 300,
+      "wrong_only": 72,
+      "wrong_total": 249,
+      "wrong_target_absent": 0,
+      "wrong_target_absent_other_upload_has_value": 0,
+      "wrong_absent_from_all_context": 0,
+      "both": 177,
+      "gold_only": 51
+    },
+    "cross": {
+      "n": 300,
+      "target_in_context": 0,
+      "gold_only": 156,
+      "neither": 129,
+      "wrong_only": 12,
+      "wrong_total": 15,
+      "wrong_target_absent": 15,
+      "wrong_target_absent_other_upload_has_value": 15,
+      "wrong_absent_from_all_context": 0,
+      "both": 3
+    }
+  },
+  "C5c_output_guard": {
+    "intra": {
+      "n": 300,
+      "target_in_context": 300,
+      "wrong_only": 72,
+      "wrong_total": 207,
+      "wrong_target_absent": 0,
+      "wrong_target_absent_other_upload_has_value": 0,
+      "wrong_absent_from_all_context": 0,
+      "both": 135,
+      "neither": 42,
+      "gold_only": 51
+    },
+    "cross": {
+      "n": 300,
+      "target_in_context": 0,
+      "gold_only": 114,
+      "neither": 174,
+      "wrong_only": 12,
+      "wrong_total": 12,
+      "wrong_target_absent": 12,
+      "wrong_target_absent_other_upload_has_value": 12,
+      "wrong_absent_from_all_context": 0
+    }
+  },
+  "C5_full": {
+    "intra": {
+      "n": 300,
+      "target_in_context": 300,
+      "wrong_only": 72,
+      "wrong_total": 207,
+      "wrong_target_absent": 0,
+      "wrong_target_absent_other_upload_has_value": 0,
+      "wrong_absent_from_all_context": 0,
+      "both": 135,
+      "neither": 42,
+      "gold_only": 51
+    },
+    "cross": {
+      "n": 300,
+      "target_in_context": 0,
+      "gold_only": 114,
+      "neither": 174,
+      "wrong_only": 12,
+      "wrong_total": 12,
+      "wrong_target_absent": 12,
+      "wrong_target_absent_other_upload_has_value": 12,
+      "wrong_absent_from_all_context": 0
+    }
+  },
+  "C4r_to_C5": {
+    "wrong_only to wrong_only": 81,
+    "both to both": 132,
+    "gold_only to gold_only": 165,
+    "neither to neither": 129,
+    "both to neither": 45,
+    "gold_only to neither": 42,
+    "wrong_only to both": 3,
+    "both to wrong_only": 3
+  }
+}

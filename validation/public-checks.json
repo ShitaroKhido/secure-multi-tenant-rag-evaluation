@@ -1,0 +1,67 @@
+{
+  "PrivacyQA-C0": {
+    "hits_by_depth": [
+      28,
+      52,
+      81,
+      102
+    ]
+  },
+  "PrivacyQA-C1": {
+    "hits_by_depth": [
+      155,
+      219,
+      249,
+      269
+    ]
+  },
+  "PrivacyQA-C1r": {
+    "hits_by_depth": [
+      155,
+      219,
+      249,
+      269
+    ]
+  },
+  "PrivacyQA-gain": 167,
+  "PrivacyQA-loss": 0,
+  "SQuAD-C0": {
+    "hits_by_depth": [
+      708,
+      801,
+      847,
+      872
+    ],
+    "annotated_span": 852
+  },
+  "SQuAD-C1": {
+    "hits_by_depth": [
+      751,
+      838,
+      882,
+      911
+    ],
+    "annotated_span": 890
+  },
+  "SQuAD-C1r": {
+    "hits_by_depth": [
+      751,
+      838,
+      882,
+      911
+    ],
+    "annotated_span": 890
+  },
+  "SQuAD-gain": 39,
+  "SQuAD-loss": 0,
+  "pilot": {
+    "sha256": "910332f9b4eb7b3dd45ec95b5db8c7f6ae4bb3df6be9178d81dade037ab72f4f",
+    "overlap_1000": 100,
+    "hits": 94,
+    "span": 93,
+    "contained": 83,
+    "contained_without_span": 2,
+    "em": 0,
+    "mean_f1": 0.30491994243996534
+  }
+}

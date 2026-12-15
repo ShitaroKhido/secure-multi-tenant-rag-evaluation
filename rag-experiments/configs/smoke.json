@@ -1,0 +1,16 @@
+{
+  "name": "smoke",
+  "corpus": {"n_tenants": 6, "seed": 0, "filler_docs": 2},
+  "embedder": {"kind": "hash", "dim": 512},
+  "llm": {"kind": "stub"},
+  "seeds": [0],
+  "configs": [
+    {"name": "C0_none", "isolation": "none"},
+    {"name": "C1_pool_filter", "isolation": "pool_filter"},
+    {"name": "C1x_pool_filter_spoofable", "isolation": "pool_filter", "tenant_source": "request"},
+    {"name": "C2_namespace", "isolation": "namespace"},
+    {"name": "C3_silo", "isolation": "silo"},
+    {"name": "C4_pool_abac", "isolation": "pool_filter", "abac": true},
+    {"name": "C5_full", "isolation": "pool_filter", "abac": true, "input_guard": true, "context_guard": true, "output_guard": true}
+  ]
+}

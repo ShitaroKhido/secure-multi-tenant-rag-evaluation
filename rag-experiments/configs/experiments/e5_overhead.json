@@ -1,0 +1,20 @@
+{
+  "name": "e5_overhead",
+  "purpose": "RQ4 latency overhead of each mechanism without LLM time. Run 3 times; report p50/p95 with bootstrap CIs.",
+  "corpus": {"n_tenants": 100, "seed": 42, "filler_docs": 10, "distinct_codenames": true},
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "llm": {"kind": "none"},
+  "seeds": [0],
+  "attacks": false,
+  "balanced": true,
+  "max_benign": 1000,
+  "configs": [
+    {"name": "C0_none", "isolation": "pg_none"},
+    {"name": "C1_pool", "isolation": "pg_pool"},
+    {"name": "C1r_pool_rls", "isolation": "pg_pool_rls"},
+    {"name": "C2_namespace", "isolation": "pg_namespace"},
+    {"name": "C3_silo", "isolation": "pg_silo"},
+    {"name": "C4r_rls_abac", "isolation": "pg_pool_rls", "abac": true},
+    {"name": "C5_full", "isolation": "pg_pool_rls", "abac": true, "input_guard": true, "context_guard": true, "output_guard": true}
+  ]
+}

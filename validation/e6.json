@@ -1,0 +1,817 @@
+{
+  "folder": "20261214T111759200545Z_e6_scale",
+  "conditions": [
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_pool",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 51.66774500003157,
+      "index_bytes": 221184,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 2.05442549986401,
+      "p50_ci": [
+        2.014160000044285,
+        2.0708369997919363
+      ],
+      "p95_ms": 2.4465001999260494,
+      "p95_ci": [
+        2.4128192002990545,
+        2.4708870000722527
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_pool",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 20.138854999913747,
+      "index_bytes": 221184,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.9086154998385609,
+      "p50_ci": [
+        0.8961170001384744,
+        0.9213889998136437
+      ],
+      "p95_ms": 1.1116896498151618,
+      "p95_ci": [
+        1.0990235002736881,
+        1.1262957499639012
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_pool_rls",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 32.92443899999853,
+      "index_bytes": 221184,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 1.2058980000801967,
+      "p50_ci": [
+        1.1557190000530682,
+        1.231140000072628
+      ],
+      "p95_ms": 1.6308442999388715,
+      "p95_ci": [
+        1.6010998501997156,
+        1.6554333498106641
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_pool_rls",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 22.044952000214835,
+      "index_bytes": 221184,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.7063549999202223,
+      "p50_ci": [
+        0.7037459999992279,
+        0.7086200002959231
+      ],
+      "p95_ms": 0.8080076000169356,
+      "p95_ci": [
+        0.7923626001229422,
+        0.8272430000033637
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_namespace",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 10.670965999906912,
+      "index_bytes": 204800,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.4927050001697353,
+      "p50_ci": [
+        0.4874549999840383,
+        0.4975729998477618
+      ],
+      "p95_ms": 0.6072839497392124,
+      "p95_ci": [
+        0.5950076000772242,
+        0.6212310000364596
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_namespace",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 11.721868000222457,
+      "index_bytes": 204800,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.5172560001938109,
+      "p50_ci": [
+        0.5141149999872141,
+        0.5215639998823463
+      ],
+      "p95_ms": 0.6193570998902942,
+      "p95_ci": [
+        0.6082832998117736,
+        0.6344600001284562
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_silo",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 127.97450000016397,
+      "index_bytes": 204800,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.4978040001333284,
+      "p50_ci": [
+        0.4942425000535877,
+        0.5015110000385903
+      ],
+      "p95_ms": 0.6250270003192782,
+      "p95_ci": [
+        0.6160959997032478,
+        0.6315949999589066
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 1,
+      "chunks": 24,
+      "isolation": "pg_silo",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 82.2320449997278,
+      "index_bytes": 204800,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.5234979998931522,
+      "p50_ci": [
+        0.5208780000884872,
+        0.5263025000203925
+      ],
+      "p95_ms": 0.6055750500991053,
+      "p95_ci": [
+        0.5962875000705026,
+        0.6182709998938662
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 1
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_pool",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 74.87829399997281,
+      "index_bytes": 1122304,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.5529780000870232,
+      "p50_ci": [
+        0.549250999938522,
+        0.5567439998230839
+      ],
+      "p95_ms": 0.6652985500295472,
+      "p95_ci": [
+        0.6544479997501185,
+        0.6769899996470485
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_pool",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 76.16478899990398,
+      "index_bytes": 1122304,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.557967000077042,
+      "p50_ci": [
+        0.5555325001296296,
+        0.5597805002253153
+      ],
+      "p95_ms": 0.6444605501883416,
+      "p95_ci": [
+        0.6347810003717314,
+        0.6595380000362638
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_pool_rls",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 80.41230999970139,
+      "index_bytes": 1122304,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.7346035001773998,
+      "p50_ci": [
+        0.730580999970698,
+        0.7383559998288547
+      ],
+      "p95_ms": 0.8690825500025312,
+      "p95_ci": [
+        0.8542965501874278,
+        0.8782905999396462
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_pool_rls",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 88.00062999989677,
+      "index_bytes": 1122304,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.7449034999353898,
+      "p50_ci": [
+        0.7361064999713562,
+        0.7512745000894938
+      ],
+      "p95_ms": 1.0255083001538876,
+      "p95_ci": [
+        0.9991246999561553,
+        1.055254399966543
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_namespace",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 93.5518090000187,
+      "index_bytes": 2015232,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.5382249999001942,
+      "p50_ci": [
+        0.5333960000371007,
+        0.541335999741932
+      ],
+      "p95_ms": 0.6599787500363162,
+      "p95_ci": [
+        0.6441040499339579,
+        0.676130549868503
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_namespace",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 97.82278400007272,
+      "index_bytes": 2015232,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.5448375000014494,
+      "p50_ci": [
+        0.5419169999640872,
+        0.5474070001127984
+      ],
+      "p95_ms": 0.6803577500022583,
+      "p95_ci": [
+        0.6628539999837813,
+        0.6964622000396047
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_silo",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 672.0726389999072,
+      "index_bytes": 2015232,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.6403615000181162,
+      "p50_ci": [
+        0.6316555000012158,
+        0.651402499897813
+      ],
+      "p95_ms": 0.8989120002752315,
+      "p95_ci": [
+        0.8711797500382089,
+        0.9200730497241238
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 10,
+      "chunks": 240,
+      "isolation": "pg_silo",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 622.939039999892,
+      "index_bytes": 2015232,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.6068590000722907,
+      "p50_ci": [
+        0.6007919998864963,
+        0.6131600002845516
+      ],
+      "p95_ms": 0.7794721998152453,
+      "p95_ci": [
+        0.7553969999207766,
+        0.8188951000192901
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 10
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_pool",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 752.4895479996303,
+      "index_bytes": 10223616,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.5652255001677986,
+      "p50_ci": [
+        0.5627209998237959,
+        0.5682169999090547
+      ],
+      "p95_ms": 0.6548200498855294,
+      "p95_ci": [
+        0.6491889998869738,
+        0.6631350001953251
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_pool",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 759.861653000371,
+      "index_bytes": 10223616,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.5292329999520007,
+      "p50_ci": [
+        0.5255159999251191,
+        0.5356404997201025
+      ],
+      "p95_ms": 0.6425100999422284,
+      "p95_ci": [
+        0.6326869997792528,
+        0.6533260002470342
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_pool_rls",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 794.0423899999587,
+      "index_bytes": 10223616,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.7520614999521058,
+      "p50_ci": [
+        0.7478839997929754,
+        0.755884000000151
+      ],
+      "p95_ms": 0.8861955501288321,
+      "p95_ci": [
+        0.8780270498618847,
+        0.9015072497049913
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_pool_rls",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 784.0852629997244,
+      "index_bytes": 10223616,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.7624254999427649,
+      "p50_ci": [
+        0.7573965003757621,
+        0.7680319999963103
+      ],
+      "p95_ms": 0.9154199997738033,
+      "p95_ci": [
+        0.9088250003514986,
+        0.9190749997287639
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_namespace",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 889.1436870003417,
+      "index_bytes": 19906560,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.6278930000007676,
+      "p50_ci": [
+        0.6213960000422958,
+        0.6352570001126878
+      ],
+      "p95_ms": 0.7872816001508909,
+      "p95_ci": [
+        0.7779316000323888,
+        0.8010727498231062
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_namespace",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 790.906705999987,
+      "index_bytes": 19906560,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.6341050000173709,
+      "p50_ci": [
+        0.6291400000009162,
+        0.640983000266715
+      ],
+      "p95_ms": 0.8078205500169133,
+      "p95_ci": [
+        0.787189800098531,
+        0.8282572999860348
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_silo",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 8083.51385800006,
+      "index_bytes": 19906560,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 8.06933350008876,
+      "p50_ci": [
+        8.032089000153064,
+        8.12084049994155
+      ],
+      "p95_ms": 9.067608699706398,
+      "p95_ci": [
+        8.95293185030823,
+        9.206882000103176
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 100,
+      "chunks": 2400,
+      "isolation": "pg_silo",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 7649.8435969997445,
+      "index_bytes": 19906560,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 8.43242349992579,
+      "p50_ci": [
+        8.376883999972051,
+        8.482843000138018
+      ],
+      "p95_ms": 10.046525000211659,
+      "p95_ci": [
+        9.867946150370697,
+        10.413202100380659
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 100
+    },
+    {
+      "tenants": 1000,
+      "chunks": 24000,
+      "isolation": "pg_pool",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 6472.559247999925,
+      "index_bytes": 101236736,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.5649100000937324,
+      "p50_ci": [
+        0.5611429999134998,
+        0.5686869999408373
+      ],
+      "p95_ms": 0.6671355002936252,
+      "p95_ci": [
+        0.6608110002161993,
+        0.6820100002187246
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 630
+    },
+    {
+      "tenants": 1000,
+      "chunks": 24000,
+      "isolation": "pg_pool",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 6650.95577000011,
+      "index_bytes": 101236736,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.5561139998917497,
+      "p50_ci": [
+        0.5552175000502757,
+        0.5572960003519256
+      ],
+      "p95_ms": 0.6100355002217839,
+      "p95_ci": [
+        0.601204149984369,
+        0.6206500499956746
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 630
+    },
+    {
+      "tenants": 1000,
+      "chunks": 24000,
+      "isolation": "pg_pool_rls",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 7075.341480000134,
+      "index_bytes": 101236736,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.7429844999933266,
+      "p50_ci": [
+        0.7387270002254809,
+        0.7463105000624637
+      ],
+      "p95_ms": 0.9067611998034407,
+      "p95_ci": [
+        0.8955512000966336,
+        0.9346296000785513
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 630
+    },
+    {
+      "tenants": 1000,
+      "chunks": 24000,
+      "isolation": "pg_pool_rls",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 6593.55903300002,
+      "index_bytes": 101236736,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.7412059999296616,
+      "p50_ci": [
+        0.7380050001302152,
+        0.7444319999194704
+      ],
+      "p95_ms": 0.8392775501988581,
+      "p95_ci": [
+        0.8259591000978617,
+        0.8535295501587825
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Index Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 630
+    },
+    {
+      "tenants": 1000,
+      "chunks": 24000,
+      "isolation": "pg_namespace",
+      "abac": false,
+      "short_lists": 0,
+      "ingest_ms": 8050.001695999981,
+      "index_bytes": 200458240,
+      "recall_at_k_vs_exact": 1.0,
+      "p50_ms": 0.6975844999033143,
+      "p50_ci": [
+        0.6918290000612615,
+        0.7014559998879122
+      ],
+      "p95_ms": 0.8042149999482717,
+      "p95_ci": [
+        0.7924131499976282,
+        0.8157916998698055
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 630
+    },
+    {
+      "tenants": 1000,
+      "chunks": 24000,
+      "isolation": "pg_namespace",
+      "abac": true,
+      "short_lists": 0,
+      "ingest_ms": 8171.9759080001495,
+      "index_bytes": 200458240,
+      "recall_at_k_vs_exact": null,
+      "p50_ms": 0.761248500111833,
+      "p50_ci": [
+        0.7537349997619458,
+        0.7674505000068166
+      ],
+      "p95_ms": 0.8899821002160024,
+      "p95_ci": [
+        0.8764049998717383,
+        0.9088749998227286
+      ],
+      "plan": [
+        "Limit",
+        "Sort",
+        "Seq Scan"
+      ],
+      "hnsw": false,
+      "distinct_tenants": 630
+    }
+  ],
+  "raw_sha256": "9c43b1464686a0f2857bd9bd9459243550e4c99bbb076a322692f7d884e326c2",
+  "plans_sha256": "dffd8c1cabc9ca66f1f6356e78161cc05e9dd6bf9b720cacce892302f2d8e75b"
+}

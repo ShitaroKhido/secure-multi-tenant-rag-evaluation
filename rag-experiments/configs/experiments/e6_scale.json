@@ -1,0 +1,15 @@
+{
+  "name": "e6_scale",
+  "purpose": "RQ4 scalability: retrieval latency, ingest time, index size and HNSW recall vs exact, by tenant count.",
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "seed": 42,
+  "tenant_counts": [1, 10, 100, 1000],
+  "filler_docs": 10,
+  "queries": 1000,
+  "warmup": 50,
+  "top_k": 4,
+  "isolation": ["pg_pool", "pg_pool_rls", "pg_namespace", "pg_silo"],
+  "max_tenants": {"pg_silo": 100},
+  "backend_opts": {"ann": "hnsw", "ef_search": 40},
+  "abac": [false, true]
+}

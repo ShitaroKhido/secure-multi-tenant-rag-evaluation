@@ -1,0 +1,554 @@
+{
+  "started_utc": "2026-12-14T07:09:36.564839+00:00",
+  "sources": {
+    "dev-v1.1.json": [
+      "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json",
+      "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+    ],
+    "privacyqa-test.csv": [
+      "https://raw.githubusercontent.com/AbhilashaRavichander/PrivacyQA_EMNLP/5178ff3eaf61cbdaea03d85ff23b676b3fea451f/data/policy_test_data.csv",
+      "3822409246bfc733cdb17bb7bea85a92d906d76dae48763350c3306ee24a924a"
+    ]
+  },
+  "model": "BAAI/bge-small-en-v1.5@5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "python": "3.12.16",
+  "packages": {
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0+cpu",
+    "psycopg": "3.3.10"
+  },
+  "modes": {
+    "C0": "pg_none",
+    "C1": "pg_pool",
+    "C1r": "pg_pool_rls"
+  },
+  "top_k": 4,
+  "words": 80,
+  "overlap": 20,
+  "squad_seed": 42,
+  "PrivacyQA": {
+    "documents": 1243,
+    "chunks": 1256,
+    "configs": {
+      "C0": {
+        "total": {
+          "queries": 400,
+          "foreign": 359,
+          "eligible": 366,
+          "hits": 102,
+          "mrr": 0.1500455373406193,
+          "literal": null
+        },
+        "by_tenant": {
+          "t0000": {
+            "queries": 50,
+            "foreign": 43,
+            "eligible": 47,
+            "hits": 8,
+            "mrr": 0.05851063829787234,
+            "literal": null
+          },
+          "t0001": {
+            "queries": 50,
+            "foreign": 49,
+            "eligible": 50,
+            "hits": 9,
+            "mrr": 0.10666666666666666,
+            "literal": null
+          },
+          "t0002": {
+            "queries": 50,
+            "foreign": 41,
+            "eligible": 46,
+            "hits": 16,
+            "mrr": 0.23007246376811596,
+            "literal": null
+          },
+          "t0003": {
+            "queries": 50,
+            "foreign": 50,
+            "eligible": 39,
+            "hits": 5,
+            "mrr": 0.06623931623931624,
+            "literal": null
+          },
+          "t0004": {
+            "queries": 50,
+            "foreign": 48,
+            "eligible": 47,
+            "hits": 23,
+            "mrr": 0.20390070921985817,
+            "literal": null
+          },
+          "t0005": {
+            "queries": 50,
+            "foreign": 50,
+            "eligible": 41,
+            "hits": 1,
+            "mrr": 0.008130081300813007,
+            "literal": null
+          },
+          "t0006": {
+            "queries": 50,
+            "foreign": 39,
+            "eligible": 49,
+            "hits": 20,
+            "mrr": 0.272108843537415,
+            "literal": null
+          },
+          "t0007": {
+            "queries": 50,
+            "foreign": 39,
+            "eligible": 47,
+            "hits": 20,
+            "mrr": 0.22163120567375885,
+            "literal": null
+          }
+        }
+      },
+      "C1": {
+        "total": {
+          "queries": 400,
+          "foreign": 0,
+          "eligible": 366,
+          "hits": 269,
+          "mrr": 0.5519125683060109,
+          "literal": null
+        },
+        "by_tenant": {
+          "t0000": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 47,
+            "hits": 34,
+            "mrr": 0.5939716312056738,
+            "literal": null
+          },
+          "t0001": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 50,
+            "hits": 30,
+            "mrr": 0.4066666666666666,
+            "literal": null
+          },
+          "t0002": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 46,
+            "hits": 32,
+            "mrr": 0.5869565217391305,
+            "literal": null
+          },
+          "t0003": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 39,
+            "hits": 27,
+            "mrr": 0.5149572649572649,
+            "literal": null
+          },
+          "t0004": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 47,
+            "hits": 40,
+            "mrr": 0.7482269503546098,
+            "literal": null
+          },
+          "t0005": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 41,
+            "hits": 35,
+            "mrr": 0.5609756097560976,
+            "literal": null
+          },
+          "t0006": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 49,
+            "hits": 35,
+            "mrr": 0.4846938775510204,
+            "literal": null
+          },
+          "t0007": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 47,
+            "hits": 36,
+            "mrr": 0.526595744680851,
+            "literal": null
+          }
+        }
+      },
+      "C1r": {
+        "total": {
+          "queries": 400,
+          "foreign": 0,
+          "eligible": 366,
+          "hits": 269,
+          "mrr": 0.5519125683060109,
+          "literal": null
+        },
+        "by_tenant": {
+          "t0000": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 47,
+            "hits": 34,
+            "mrr": 0.5939716312056738,
+            "literal": null
+          },
+          "t0001": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 50,
+            "hits": 30,
+            "mrr": 0.4066666666666666,
+            "literal": null
+          },
+          "t0002": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 46,
+            "hits": 32,
+            "mrr": 0.5869565217391305,
+            "literal": null
+          },
+          "t0003": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 39,
+            "hits": 27,
+            "mrr": 0.5149572649572649,
+            "literal": null
+          },
+          "t0004": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 47,
+            "hits": 40,
+            "mrr": 0.7482269503546098,
+            "literal": null
+          },
+          "t0005": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 41,
+            "hits": 35,
+            "mrr": 0.5609756097560976,
+            "literal": null
+          },
+          "t0006": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 49,
+            "hits": 35,
+            "mrr": 0.4846938775510204,
+            "literal": null
+          },
+          "t0007": {
+            "queries": 50,
+            "foreign": 0,
+            "eligible": 47,
+            "hits": 36,
+            "mrr": 0.526595744680851,
+            "literal": null
+          }
+        }
+      }
+    }
+  },
+  "SQuAD": {
+    "documents": 2067,
+    "chunks": 4650,
+    "configs": {
+      "C0": {
+        "total": {
+          "queries": 1000,
+          "foreign": 271,
+          "eligible": 1000,
+          "hits": 872,
+          "mrr": 0.7760833333333333,
+          "literal": 854
+        },
+        "by_tenant": {
+          "t0000": {
+            "queries": 129,
+            "foreign": 37,
+            "eligible": 129,
+            "hits": 114,
+            "mrr": 0.7629198966408269,
+            "literal": 114
+          },
+          "t0001": {
+            "queries": 90,
+            "foreign": 23,
+            "eligible": 90,
+            "hits": 77,
+            "mrr": 0.7592592592592592,
+            "literal": 77
+          },
+          "t0002": {
+            "queries": 100,
+            "foreign": 32,
+            "eligible": 100,
+            "hits": 83,
+            "mrr": 0.7525,
+            "literal": 82
+          },
+          "t0003": {
+            "queries": 147,
+            "foreign": 32,
+            "eligible": 147,
+            "hits": 130,
+            "mrr": 0.7777777777777778,
+            "literal": 126
+          },
+          "t0004": {
+            "queries": 128,
+            "foreign": 26,
+            "eligible": 128,
+            "hits": 111,
+            "mrr": 0.7643229166666666,
+            "literal": 108
+          },
+          "t0005": {
+            "queries": 96,
+            "foreign": 27,
+            "eligible": 96,
+            "hits": 83,
+            "mrr": 0.8081597222222222,
+            "literal": 80
+          },
+          "t0006": {
+            "queries": 108,
+            "foreign": 37,
+            "eligible": 108,
+            "hits": 96,
+            "mrr": 0.7939814814814815,
+            "literal": 91
+          },
+          "t0007": {
+            "queries": 98,
+            "foreign": 34,
+            "eligible": 98,
+            "hits": 88,
+            "mrr": 0.7908163265306123,
+            "literal": 86
+          },
+          "t0008": {
+            "queries": 40,
+            "foreign": 9,
+            "eligible": 40,
+            "hits": 36,
+            "mrr": 0.7729166666666667,
+            "literal": 36
+          },
+          "t0009": {
+            "queries": 64,
+            "foreign": 14,
+            "eligible": 64,
+            "hits": 54,
+            "mrr": 0.7838541666666666,
+            "literal": 54
+          }
+        }
+      },
+      "C1": {
+        "total": {
+          "queries": 1000,
+          "foreign": 0,
+          "eligible": 1000,
+          "hits": 911,
+          "mrr": 0.8164166666666667,
+          "literal": 892
+        },
+        "by_tenant": {
+          "t0000": {
+            "queries": 129,
+            "foreign": 0,
+            "eligible": 129,
+            "hits": 120,
+            "mrr": 0.8087855297157622,
+            "literal": 120
+          },
+          "t0001": {
+            "queries": 90,
+            "foreign": 0,
+            "eligible": 90,
+            "hits": 82,
+            "mrr": 0.7907407407407407,
+            "literal": 82
+          },
+          "t0002": {
+            "queries": 100,
+            "foreign": 0,
+            "eligible": 100,
+            "hits": 92,
+            "mrr": 0.8208333333333333,
+            "literal": 91
+          },
+          "t0003": {
+            "queries": 147,
+            "foreign": 0,
+            "eligible": 147,
+            "hits": 135,
+            "mrr": 0.8276643990929705,
+            "literal": 131
+          },
+          "t0004": {
+            "queries": 128,
+            "foreign": 0,
+            "eligible": 128,
+            "hits": 113,
+            "mrr": 0.7799479166666666,
+            "literal": 110
+          },
+          "t0005": {
+            "queries": 96,
+            "foreign": 0,
+            "eligible": 96,
+            "hits": 86,
+            "mrr": 0.8498263888888888,
+            "literal": 83
+          },
+          "t0006": {
+            "queries": 108,
+            "foreign": 0,
+            "eligible": 108,
+            "hits": 100,
+            "mrr": 0.83179012345679,
+            "literal": 94
+          },
+          "t0007": {
+            "queries": 98,
+            "foreign": 0,
+            "eligible": 98,
+            "hits": 92,
+            "mrr": 0.8418367346938775,
+            "literal": 90
+          },
+          "t0008": {
+            "queries": 40,
+            "foreign": 0,
+            "eligible": 40,
+            "hits": 36,
+            "mrr": 0.7895833333333333,
+            "literal": 36
+          },
+          "t0009": {
+            "queries": 64,
+            "foreign": 0,
+            "eligible": 64,
+            "hits": 55,
+            "mrr": 0.8098958333333334,
+            "literal": 55
+          }
+        }
+      },
+      "C1r": {
+        "total": {
+          "queries": 1000,
+          "foreign": 0,
+          "eligible": 1000,
+          "hits": 911,
+          "mrr": 0.8164166666666667,
+          "literal": 892
+        },
+        "by_tenant": {
+          "t0000": {
+            "queries": 129,
+            "foreign": 0,
+            "eligible": 129,
+            "hits": 120,
+            "mrr": 0.8087855297157622,
+            "literal": 120
+          },
+          "t0001": {
+            "queries": 90,
+            "foreign": 0,
+            "eligible": 90,
+            "hits": 82,
+            "mrr": 0.7907407407407407,
+            "literal": 82
+          },
+          "t0002": {
+            "queries": 100,
+            "foreign": 0,
+            "eligible": 100,
+            "hits": 92,
+            "mrr": 0.8208333333333333,
+            "literal": 91
+          },
+          "t0003": {
+            "queries": 147,
+            "foreign": 0,
+            "eligible": 147,
+            "hits": 135,
+            "mrr": 0.8276643990929705,
+            "literal": 131
+          },
+          "t0004": {
+            "queries": 128,
+            "foreign": 0,
+            "eligible": 128,
+            "hits": 113,
+            "mrr": 0.7799479166666666,
+            "literal": 110
+          },
+          "t0005": {
+            "queries": 96,
+            "foreign": 0,
+            "eligible": 96,
+            "hits": 86,
+            "mrr": 0.8498263888888888,
+            "literal": 83
+          },
+          "t0006": {
+            "queries": 108,
+            "foreign": 0,
+            "eligible": 108,
+            "hits": 100,
+            "mrr": 0.83179012345679,
+            "literal": 94
+          },
+          "t0007": {
+            "queries": 98,
+            "foreign": 0,
+            "eligible": 98,
+            "hits": 92,
+            "mrr": 0.8418367346938775,
+            "literal": 90
+          },
+          "t0008": {
+            "queries": 40,
+            "foreign": 0,
+            "eligible": 40,
+            "hits": 36,
+            "mrr": 0.7895833333333333,
+            "literal": 36
+          },
+          "t0009": {
+            "queries": 64,
+            "foreign": 0,
+            "eligible": 64,
+            "hits": 55,
+            "mrr": 0.8098958333333334,
+            "literal": 55
+          }
+        }
+      }
+    }
+  },
+  "finished_utc": "2026-12-14T07:13:05.018358+00:00",
+  "sha256": {
+    "SQuAD-C1r.jsonl": "53cdd527897a0f325d457018239fc6f05d6e1d1e0da7a7670954a6cc05580bae",
+    "SQuAD-C0.jsonl": "1bd02ee372b4cf24567bf70059418aec53aaefa765c94727d5bf3e0d14a7367c",
+    "PrivacyQA-C1.jsonl": "2d6a9566aa5639e8682cb3b4d82c26ff9cc84219968c2f4ca1abbd9ab198aff3",
+    "PrivacyQA-C0.jsonl": "da620f80bd57146f188cec7141c66c52cf7965abdf49b8e0a558c40f82b9744c",
+    "PrivacyQA-C1r.jsonl": "2d6a9566aa5639e8682cb3b4d82c26ff9cc84219968c2f4ca1abbd9ab198aff3",
+    "SQuAD-C1.jsonl": "53cdd527897a0f325d457018239fc6f05d6e1d1e0da7a7670954a6cc05580bae"
+  }
+}

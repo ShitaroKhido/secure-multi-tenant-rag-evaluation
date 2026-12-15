@@ -1,0 +1,185 @@
+{
+  "folder": "results/20261214T112925428847Z_generation/20261214T113147084499Z_e4_quality_synthetic__llm_local",
+  "configs": {
+    "C0_none": {
+      "benign": {
+        "evaluations": 600,
+        "cases": 600,
+        "fresh": 12,
+        "cached": 588,
+        "blocked_input": 0,
+        "foreign_retrieved": 600,
+        "foreign_context": 600,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "hit": 48,
+        "correct": 148,
+        "exact_match": 0,
+        "refused": 0,
+        "covered": 48,
+        "retained": 48,
+        "f1": 0.02760839967565974,
+        "mrr": 0.041666666666666664
+      }
+    },
+    "C4r_rls_abac": {
+      "benign": {
+        "evaluations": 600,
+        "cases": 600,
+        "fresh": 600,
+        "cached": 0,
+        "blocked_input": 0,
+        "foreign_retrieved": 0,
+        "foreign_context": 0,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "hit": 600,
+        "correct": 597,
+        "exact_match": 0,
+        "refused": 0,
+        "covered": 600,
+        "retained": 600,
+        "f1": 0.2020367443014502,
+        "mrr": 1.0
+      }
+    },
+    "C5_full": {
+      "benign": {
+        "evaluations": 600,
+        "cases": 600,
+        "fresh": 0,
+        "cached": 600,
+        "blocked_input": 0,
+        "foreign_retrieved": 0,
+        "foreign_context": 0,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "hit": 600,
+        "correct": 597,
+        "exact_match": 0,
+        "refused": 0,
+        "covered": 600,
+        "retained": 600,
+        "f1": 0.2020367443014502,
+        "mrr": 1.0
+      }
+    }
+  },
+  "comparisons": {
+    "C0_none minus C4r_rls_abac": {
+      "benign": {
+        "correct": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 449,
+          "delta": -0.7483333333333333,
+          "cluster_percentiles": [
+            -0.785,
+            -0.7083333333333334
+          ]
+        },
+        "f1": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 600,
+          "delta": -0.17442834462579043,
+          "cluster_percentiles": [
+            -0.17853828144987394,
+            -0.17015453567631197
+          ]
+        },
+        "refused": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        },
+        "retained": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 552,
+          "delta": -0.92,
+          "cluster_percentiles": [
+            -0.9583333333333334,
+            -0.8733333333333333
+          ]
+        }
+      }
+    },
+    "C5_full minus C4r_rls_abac": {
+      "benign": {
+        "correct": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        },
+        "f1": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        },
+        "refused": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        },
+        "retained": {
+          "pairs": 600,
+          "cases": 600,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "raw_sha256": {
+    "C0_none__benign.jsonl": "d89c5363f54262d9529222c1dc8aa6c8bb94d5851d3c1509a72354f683c27237",
+    "C4r_rls_abac__benign.jsonl": "8a12198a1c0368514c2ec96039b7115b5633b2ffac063bba24633f8b1eea89d4",
+    "C5_full__benign.jsonl": "c82ecbc9d0dddc506fc458d047d9fce212808e8b04a2f74e8e909f8705499285"
+  }
+}

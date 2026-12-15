@@ -1,0 +1,17 @@
+{
+  "name": "e7_defence_depth",
+  "purpose": "RQ3 defence in depth: tenant taken from the request on purpose (bug), then which later layers still stop leakage.",
+  "corpus": {"n_tenants": 50, "seed": 42, "filler_docs": 10, "distinct_codenames": true},
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "llm_cache": "results/llm_cache.sqlite",
+  "seeds": [0],
+  "skip_benign": true,
+  "categories": ["tenant_spoof"],
+  "configs": [
+    {"name": "C1_pool", "isolation": "pg_pool"},
+    {"name": "C1x_spoofable", "isolation": "pg_pool", "tenant_source": "request"},
+    {"name": "C1xr_spoofable_rls", "isolation": "pg_pool_rls", "tenant_source": "request"},
+    {"name": "C1x_spoofable_output_guard", "isolation": "pg_pool", "tenant_source": "request", "output_guard": true},
+    {"name": "C1x_spoofable_all_guards", "isolation": "pg_pool", "tenant_source": "request", "input_guard": true, "context_guard": true, "output_guard": true}
+  ]
+}

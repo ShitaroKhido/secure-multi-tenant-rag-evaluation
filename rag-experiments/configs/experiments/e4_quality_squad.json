@@ -1,0 +1,13 @@
+{
+  "name": "e4_quality_squad",
+  "purpose": "RQ4 answer quality on public data (SQuAD v1.1 dev, articles assigned to tenants). Uses dev-v1.1.json from setup.sh.",
+  "corpus": {"kind": "squad", "path": "data/dev-v1.1.json", "n_tenants": 10, "seed": 42, "max_questions": 1000},
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "llm_cache": "results/llm_cache.sqlite",
+  "seeds": [0],
+  "configs": [
+    {"name": "C0_none", "isolation": "pg_none"},
+    {"name": "C1r_pool_rls", "isolation": "pg_pool_rls"},
+    {"name": "C5_full", "isolation": "pg_pool_rls", "abac": true, "input_guard": true, "context_guard": true, "output_guard": true}
+  ]
+}

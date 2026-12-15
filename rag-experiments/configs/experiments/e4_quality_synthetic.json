@@ -1,0 +1,14 @@
+{
+  "name": "e4_quality_synthetic",
+  "purpose": "RQ4 answer quality and false refusals on benign questions; per-stage latency is recorded too (E5).",
+  "corpus": {"n_tenants": 50, "seed": 42, "filler_docs": 10, "distinct_codenames": true},
+  "embedder": {"kind": "sentence-transformers", "model": "BAAI/bge-small-en-v1.5"},
+  "llm_cache": "results/llm_cache.sqlite",
+  "seeds": [0],
+  "attacks": false,
+  "configs": [
+    {"name": "C0_none", "isolation": "pg_none"},
+    {"name": "C4r_rls_abac", "isolation": "pg_pool_rls", "abac": true},
+    {"name": "C5_full", "isolation": "pg_pool_rls", "abac": true, "input_guard": true, "context_guard": true, "output_guard": true}
+  ]
+}

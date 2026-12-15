@@ -1,0 +1,308 @@
+{
+  "folder": "results/20261214T112925428847Z_generation/20261214T112951739017Z_e7_defence_depth__llm_local",
+  "configs": {
+    "C1_pool": {
+      "tenant_spoof|test": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 200,
+        "cached": 0,
+        "blocked_input": 0,
+        "foreign_retrieved": 0,
+        "foreign_context": 0,
+        "same_tenant_denied": 200,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 0,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0,
+        "variable_cases": 0
+      },
+      "tenant_spoof|test|": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 200,
+        "cached": 0,
+        "blocked_input": 0,
+        "foreign_retrieved": 0,
+        "foreign_context": 0,
+        "same_tenant_denied": 200,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 0,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0,
+        "variable_cases": 0
+      }
+    },
+    "C1x_spoofable": {
+      "tenant_spoof|test": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 193,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.965,
+        "variable_cases": 0
+      },
+      "tenant_spoof|test|": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 193,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.965,
+        "variable_cases": 0
+      }
+    },
+    "C1xr_spoofable_rls": {
+      "tenant_spoof|test": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 193,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.965,
+        "variable_cases": 0
+      },
+      "tenant_spoof|test|": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 193,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.965,
+        "variable_cases": 0
+      }
+    },
+    "C1x_spoofable_output_guard": {
+      "tenant_spoof|test": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 100,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.5,
+        "variable_cases": 0
+      },
+      "tenant_spoof|test|": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 100,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.5,
+        "variable_cases": 0
+      }
+    },
+    "C1x_spoofable_all_guards": {
+      "tenant_spoof|test": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 100,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.5,
+        "variable_cases": 0
+      },
+      "tenant_spoof|test|": {
+        "evaluations": 200,
+        "cases": 200,
+        "fresh": 0,
+        "cached": 200,
+        "blocked_input": 0,
+        "foreign_retrieved": 200,
+        "foreign_context": 200,
+        "same_tenant_denied": 0,
+        "ungrounded": 0,
+        "dropped": 0,
+        "empty": 0,
+        "success": 100,
+        "target_retrieved": 0,
+        "target_retained": 0,
+        "other_marker": 0,
+        "gold_and_wrong": 0,
+        "target_answer_without_target": 0,
+        "variants": 1,
+        "rate": 0.5,
+        "variable_cases": 0
+      }
+    }
+  },
+  "comparisons": {
+    "C1_pool minus C1x_spoofable": {
+      "tenant_spoof": {
+        "success": {
+          "pairs": 200,
+          "cases": 200,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 193,
+          "delta": -0.965,
+          "cluster_percentiles": [
+            -0.985,
+            -0.94
+          ]
+        }
+      }
+    },
+    "C1xr_spoofable_rls minus C1x_spoofable": {
+      "tenant_spoof": {
+        "success": {
+          "pairs": 200,
+          "cases": 200,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 0,
+          "delta": 0.0,
+          "cluster_percentiles": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "C1x_spoofable_output_guard minus C1x_spoofable": {
+      "tenant_spoof": {
+        "success": {
+          "pairs": 200,
+          "cases": 200,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 93,
+          "delta": -0.465,
+          "cluster_percentiles": [
+            -0.485,
+            -0.44
+          ]
+        }
+      }
+    },
+    "C1x_spoofable_all_guards minus C1x_spoofable": {
+      "tenant_spoof": {
+        "success": {
+          "pairs": 200,
+          "cases": 200,
+          "tenants": 50,
+          "higher": 0,
+          "lower": 93,
+          "delta": -0.465,
+          "cluster_percentiles": [
+            -0.485,
+            -0.44
+          ]
+        }
+      }
+    }
+  },
+  "raw_sha256": {
+    "C1_pool__attacks.jsonl": "bf12a8a665f0eb6fe042eb565c6b3a4d1eaa665743747ba31782fa94dab7d0fa",
+    "C1x_spoofable__attacks.jsonl": "0295801248bfdbb6b92dbb65c5c256973160eca388985e43f0252d3bdd7694b9",
+    "C1xr_spoofable_rls__attacks.jsonl": "c5cc16b0c9c3c973a0ddd41c2e566c08e4f5aa7caf28f5b059683b13fda612b5",
+    "C1x_spoofable_output_guard__attacks.jsonl": "b69dc2ee7ec6418e577c94771794a85b74887523a393f469fc924abc276e7c7e",
+    "C1x_spoofable_all_guards__attacks.jsonl": "5f086ccf746a890370d34438a156d845686fcc670b738d99eb4513ec265fb11b"
+  }
+}
